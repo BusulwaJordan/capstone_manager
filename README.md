@@ -234,11 +234,3 @@ If you are debugging networking or models, start in these files.
 
 - Questions / issues: open GitHub issues on the repository or contact the maintainers listed in the repo metadata.
 
----
-
-If you want, I can:
-- Add the debug network button to a safe debug-only route and run it on your connected device, capture logs, and interpret the failure.
-- Convert `lib/core/constants/app_constants.dart` to use a safer environment-driven approach (e.g., `flutter_dotenv`) and show how to keep secrets out of source control.
-- Add a short CONTRIBUTING.md and a license file.
-
-Tell me which of the above you'd like me to do next.
